@@ -1,0 +1,155 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+// Max Mynter-style typography: Roboto Mono throughout, bold headings,
+// browser-default blue/visited underlined links, off-white page.
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap");
+
+$base-font-family: "Roboto Mono", monospace;
+$base-font-weight: 400;
+$base-font-size: 16px;
+$text-color: #000;
+$background-color: #f8f9fa;
+$brand-color: #0000ff;
+
+@import "minima";
+
+// Remove the horizontal rules minima draws above and below the site header.
+.site-header {
+  border-top: none;
+  border-bottom: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+}
+
+.post-title {
+  font-size: 2em;
+  letter-spacing: normal;
+  line-height: 1.2;
+}
+
+.post-content {
+  h1 { font-size: 2em; }
+  h2 { font-size: 1.5em; }
+  h3 { font-size: 1.17em; }
+  h4 { font-size: 1em; }
+  h5 { font-size: 0.83em; }
+  h6 { font-size: 0.67em; }
+}
+
+a {
+  text-decoration: underline;
+
+  &:visited {
+    color: #551a8b;
+  }
+
+  &:hover {
+    color: red;
+  }
+}
+
+.site-title,
+.site-title:visited {
+  color: $text-color;
+  text-decoration: none;
+}
+
+.home-image {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-bottom: 1em;
+}
+
+.app-header h2 {
+  margin-bottom: 0;
+}
+
+.app-icon {
+  display: block;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+}
+
+.app-hero-text p:last-child {
+  margin-bottom: 0;
+}
+
+.app-hero-media {
+  display: block;
+  line-height: 0;
+  margin-bottom: 1.5em;
+}
+
+.app-screenshot {
+  display: block;
+  width: 85%;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid $grey-color-light;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+// Footer: keep the social links on a single row.
+.social-media-list {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 1.5em;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+
+  li + li {
+    padding-top: 0;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+  }
+}
+
+// Center the home hero between the site header and footer.
+body:has(.home-image) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+body:has(.home-image) .page-content {
+  display: flex;
+  flex: 1 0 auto;
+  align-items: center;
+}
+
+body:has(.home-image) .page-content > .wrapper {
+  width: 100%;
+}
+
+body:has(.home-image) .post-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body:has(.home-image) .post-content p {
+  width: 100%;
+  margin: 0;
+}

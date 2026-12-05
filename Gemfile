@@ -18,6 +18,11 @@ group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.12"
 end
 
+# Ruby 3.0+ dropped WEBrick from the standard library, but `jekyll serve` still
+# needs it. Without this, serving on Ruby 3.x fails with "cannot load such file --
+# webrick".
+gem "webrick", "~> 1.8"
+
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
 # and associated library.
 platforms :mingw, :x64_mingw, :mswin, :jruby do
