@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "On the experiences of apprehending the unity of Reality"
+title: "On the Experiences of Apprehending the Unity of Reality"
 date: 2026-12-12
 categories: posts
 ---
