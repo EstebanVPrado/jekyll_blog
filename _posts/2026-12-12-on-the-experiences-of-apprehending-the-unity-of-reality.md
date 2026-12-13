@@ -7,13 +7,13 @@ categories: posts
 
 Truth, love, beauty, and justice are all experiences of the unity of reality.
 
-When we understand, connect two ideas, and have an aha!-moment, we experience truth. Apprehending the unity of reality with the intellect is the experience of truth. Knowledge is unitary because all knowledge is knowledge about the same reality.
+Apprehending the unity of reality with the intellect is the experience of truth. Knowledge is unitary because all knowledge is about the same reality.
 
-When we experience connection with someone, we experience love. Apprehending the unity of reality with emotion is the experience of love. All beings come from the being of reality, the is-ness of reality.
+Apprehending the unity of reality with emotion is the experience of love. All beings come from the same reality. Why is it, that looking into somone's eye is profound? In a sense, it is the universe looking at itself, and recognizing its being in the other.
 
-When we experience a sense of awe and merge with the object of our contemplation, we experience unity. Apprehending the unity of reality with the senses is the experience of beauty.
+Apprehending the unity of reality with the senses is the experience of beauty. When we experience a sense of awe and merge with the object of our contemplation, we experience unity. 
 
-When we experience the right action, we experience unity. Apprehending the unity of reality with the right action is the experience of justice. The right action is right because the one is not another, but the same one.
+Finally, apprehending the unity of reality with the right action is the experience of morality or justice. The right action is right because the being behind all beings is the being of reality, which is one. The golden rule of "Do to others whatever you would like them to do to you" has a metaphysical origin.
 
 Truth, love, beauty, and justice are all experiences of the unity of reality. The source of every good experience is the apprehension of the unity of reality - the feeling of connectedness. Conversely, the source of every bad experience, is the feeling of separateness.
 
